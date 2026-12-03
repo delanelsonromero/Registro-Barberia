@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">ValenBarbers</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_appointments">Turnos</string>
+    <string name="nav_clients">Clientes</string>
+    <string name="nav_calendar">Agenda</string>
+    <string name="nav_more">Gestión</string>
+    <string name="action_new_appointment">Nuevo Turno</string>
+    <string name="action_new_client">Nuevo Cliente</string>
+    <string name="action_view_calendar">Ver Agenda</string>
+    <string name="action_cancel_appointment">Cancelar Turno</string>
+    <string name="action_send_whatsapp">Enviar WhatsApp</string>
+    <string name="rating_question">¿Cómo fue tu experiencia en nuestra barbería?</string>
+    <string name="rating_submit">Enviar Calificación</string>
+    <string name="default_shop_name">ValenBarbers</string>
+</resources>

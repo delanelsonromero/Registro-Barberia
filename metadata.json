@@ -1,0 +1,6 @@
+{
+  "name": "ValenBarbers",
+  "description": "Aplicación profesional de gestión para barbería con turnos, clientes, servicios, agenda, WhatsApp, calificaciones y estadísticas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
